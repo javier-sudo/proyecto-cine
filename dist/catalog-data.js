@@ -1563,7 +1563,7 @@ window.KIMUN_CATALOG = {
             "name": "HMI 12k PAR",
             "brand": "ARRI",
             "detail": "",
-            "availability": "2",
+            "availability": "2.0",
             "mode": "Rental",
             "category": "HMI"
           },
@@ -1572,7 +1572,7 @@ window.KIMUN_CATALOG = {
             "name": "CHIMERA HMI 12k",
             "brand": "",
             "detail": "",
-            "availability": "2",
+            "availability": "2.0",
             "mode": "Rental",
             "category": "HMI"
           },
@@ -1581,7 +1581,7 @@ window.KIMUN_CATALOG = {
             "name": "HMI FRESNEL 18-12 K",
             "brand": "ARRI",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "HMI"
           },
@@ -1590,7 +1590,7 @@ window.KIMUN_CATALOG = {
             "name": "HMI 6k PAR",
             "brand": "ARRI",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "HMI"
           },
@@ -1599,7 +1599,7 @@ window.KIMUN_CATALOG = {
             "name": "CHIMERA HMI 6k",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "HMI"
           },
@@ -1608,7 +1608,7 @@ window.KIMUN_CATALOG = {
             "name": "HMI 4k PAR",
             "brand": "ARRI",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "HMI"
           },
@@ -1617,7 +1617,7 @@ window.KIMUN_CATALOG = {
             "name": "CHIMERA HMI 4k",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "HMI"
           },
@@ -1626,7 +1626,7 @@ window.KIMUN_CATALOG = {
             "name": "HMI FRESNEL 4K ONLY HEAD.",
             "brand": "ARRI",
             "detail": "",
-            "availability": "2",
+            "availability": "2.0",
             "mode": "Rental",
             "category": "HMI"
           },
@@ -1635,7 +1635,7 @@ window.KIMUN_CATALOG = {
             "name": "HMI PAR 1.2 KW + CHIMERA",
             "brand": "ARRI",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "HMI"
           },
@@ -1644,7 +1644,7 @@ window.KIMUN_CATALOG = {
             "name": "HMI PAR 400 W JOKER",
             "brand": "",
             "detail": "",
-            "availability": "2",
+            "availability": "2.0",
             "mode": "Rental",
             "category": "HMI"
           },
@@ -1653,7 +1653,7 @@ window.KIMUN_CATALOG = {
             "name": "HMI PAR 200 W JOKER",
             "brand": "",
             "detail": "",
-            "availability": "2",
+            "availability": "2.0",
             "mode": "Rental",
             "category": "HMI"
           },
@@ -1662,7 +1662,7 @@ window.KIMUN_CATALOG = {
             "name": "GLOBO HMI 4k",
             "brand": "AIRSTAR",
             "detail": "",
-            "availability": "2",
+            "availability": "2.0",
             "mode": "Rental",
             "category": "HMI"
           },
@@ -1671,7 +1671,7 @@ window.KIMUN_CATALOG = {
             "name": "GLOBO HMI 8 KW.",
             "brand": "AIRSTAR",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "HMI"
           },
@@ -1680,7 +1680,7 @@ window.KIMUN_CATALOG = {
             "name": "GLOBO HMI 1,2 KW",
             "brand": "AIRSTAR",
             "detail": "",
-            "availability": "2",
+            "availability": "2.0",
             "mode": "Rental",
             "category": "HMI"
           }
@@ -1694,7 +1694,7 @@ window.KIMUN_CATALOG = {
             "name": "FRESNEL 20 KILO.",
             "brand": "ARRI",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Tungsteno"
           },
@@ -1703,7 +1703,7 @@ window.KIMUN_CATALOG = {
             "name": "GLOBO CRISTA 2k",
             "brand": "AIRSTAR",
             "detail": "",
-            "availability": "3",
+            "availability": "3.0",
             "mode": "Rental",
             "category": "Tungsteno"
           },
@@ -1712,7 +1712,7 @@ window.KIMUN_CATALOG = {
             "name": "GLOBO GALAX 2k",
             "brand": "AIRSTAR",
             "detail": "",
-            "availability": "3",
+            "availability": "3.0",
             "mode": "Rental",
             "category": "Tungsteno"
           },
@@ -1721,7 +1721,7 @@ window.KIMUN_CATALOG = {
             "name": "GLOBO TUNGSTENO 4K LUNIX",
             "brand": "",
             "detail": "",
-            "availability": "2",
+            "availability": "2.0",
             "mode": "Rental",
             "category": "Tungsteno"
           },
@@ -1730,7 +1730,7 @@ window.KIMUN_CATALOG = {
             "name": "GLOBO TUNGSTENO 4K SIROCCO",
             "brand": "",
             "detail": "",
-            "availability": "2",
+            "availability": "2.0",
             "mode": "Rental",
             "category": "Tungsteno"
           },
@@ -1739,7 +1739,7 @@ window.KIMUN_CATALOG = {
             "name": "GLOBO TUNGSTENO 2K SIROCCO",
             "brand": "",
             "detail": "",
-            "availability": "2",
+            "availability": "2.0",
             "mode": "Rental",
             "category": "Tungsteno"
           },
@@ -1748,7 +1748,7 @@ window.KIMUN_CATALOG = {
             "name": "MALETA 300-650",
             "brand": "ARRI",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Tungsteno"
           },
@@ -1757,7 +1757,7 @@ window.KIMUN_CATALOG = {
             "name": "PARES 64",
             "brand": "",
             "detail": "",
-            "availability": "6",
+            "availability": "6.0",
             "mode": "Rental",
             "category": "Tungsteno"
           },
@@ -1766,7 +1766,7 @@ window.KIMUN_CATALOG = {
             "name": "SPACE LIGHT DE 5 KILO",
             "brand": "",
             "detail": "",
-            "availability": "4",
+            "availability": "4.0",
             "mode": "Rental",
             "category": "Tungsteno"
           },
@@ -1775,7 +1775,7 @@ window.KIMUN_CATALOG = {
             "name": "FRESNEL 5 KW COLORTRAN",
             "brand": "",
             "detail": "",
-            "availability": "3",
+            "availability": "3.0",
             "mode": "Rental",
             "category": "Tungsteno"
           },
@@ -1793,7 +1793,7 @@ window.KIMUN_CATALOG = {
             "name": "FRESNEL 300 W ARRI",
             "brand": "",
             "detail": "",
-            "availability": "4",
+            "availability": "4.0",
             "mode": "Rental",
             "category": "Tungsteno"
           },
@@ -1802,7 +1802,7 @@ window.KIMUN_CATALOG = {
             "name": "FRESNEL 650 STRANLIGHT",
             "brand": "",
             "detail": "",
-            "availability": "4",
+            "availability": "4.0",
             "mode": "Rental",
             "category": "Tungsteno"
           },
@@ -1811,7 +1811,7 @@ window.KIMUN_CATALOG = {
             "name": "TOTAS 800W",
             "brand": "",
             "detail": "",
-            "availability": "4",
+            "availability": "4.0",
             "mode": "Rental",
             "category": "Tungsteno"
           },
@@ -1820,7 +1820,7 @@ window.KIMUN_CATALOG = {
             "name": "DEDO-LIGHT 650W C/SEGUIDOR 180MM",
             "brand": "",
             "detail": "",
-            "availability": "2",
+            "availability": "2.0",
             "mode": "Rental",
             "category": "Tungsteno"
           },
@@ -1829,7 +1829,7 @@ window.KIMUN_CATALOG = {
             "name": "BRUTOS 650W X6",
             "brand": "",
             "detail": "",
-            "availability": "8",
+            "availability": "8.0",
             "mode": "Rental",
             "category": "Tungsteno"
           }
@@ -1843,7 +1843,7 @@ window.KIMUN_CATALOG = {
             "name": "APUTURE F21",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "LED"
           },
@@ -1852,7 +1852,7 @@ window.KIMUN_CATALOG = {
             "name": "APUTURE LANTER F21",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "LED"
           },
@@ -1861,7 +1861,7 @@ window.KIMUN_CATALOG = {
             "name": "APUTURE F22",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "LED"
           },
@@ -1870,7 +1870,7 @@ window.KIMUN_CATALOG = {
             "name": "APUTURE LANTER F22",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "LED"
           },
@@ -1879,7 +1879,7 @@ window.KIMUN_CATALOG = {
             "name": "APUTURE SOFTBOX INFLABLE",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "LED"
           },
@@ -1888,7 +1888,7 @@ window.KIMUN_CATALOG = {
             "name": "APUTURE MC PRO MALETA X8",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "LED"
           }
@@ -1902,7 +1902,7 @@ window.KIMUN_CATALOG = {
             "name": "KINOMEGA BANK 4 TUBOS LARGO",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Tubos"
           },
@@ -1911,7 +1911,7 @@ window.KIMUN_CATALOG = {
             "name": "KINOMEGA BANK 2 TUBOS LARGO",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Tubos"
           },
@@ -1920,7 +1920,7 @@ window.KIMUN_CATALOG = {
             "name": "KINOFLO VISTA 600 AM-TEM",
             "brand": "",
             "detail": "",
-            "availability": "2",
+            "availability": "2.0",
             "mode": "Rental",
             "category": "Tubos"
           },
@@ -1929,7 +1929,7 @@ window.KIMUN_CATALOG = {
             "name": "KINO FLO 8 TUBO FLAT HEAD",
             "brand": "",
             "detail": "",
-            "availability": "2",
+            "availability": "2.0",
             "mode": "Rental",
             "category": "Tubos"
           },
@@ -1938,7 +1938,7 @@ window.KIMUN_CATALOG = {
             "name": "KINO FLO 4 TUBO LARGO",
             "brand": "",
             "detail": "",
-            "availability": "4",
+            "availability": "4.0",
             "mode": "Rental",
             "category": "Tubos"
           },
@@ -1947,7 +1947,7 @@ window.KIMUN_CATALOG = {
             "name": "KINO FLO 4 TUBO CORTO",
             "brand": "",
             "detail": "",
-            "availability": "4",
+            "availability": "4.0",
             "mode": "Rental",
             "category": "Tubos"
           },
@@ -1956,7 +1956,7 @@ window.KIMUN_CATALOG = {
             "name": "KINO FLO BARFLAY 400",
             "brand": "",
             "detail": "",
-            "availability": "2",
+            "availability": "2.0",
             "mode": "Rental",
             "category": "Tubos"
           },
@@ -1965,7 +1965,7 @@ window.KIMUN_CATALOG = {
             "name": "SET MICRO KINO 4\" (4 Unid)",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Tubos"
           },
@@ -1974,7 +1974,7 @@ window.KIMUN_CATALOG = {
             "name": "SET KINO FLO 15\"",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Tubos"
           },
@@ -1983,7 +1983,7 @@ window.KIMUN_CATALOG = {
             "name": "SET KINO FLO 9\"",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Tubos"
           },
@@ -1992,7 +1992,7 @@ window.KIMUN_CATALOG = {
             "name": "KINO FLO KAMIO PARA CAMARA",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Tubos"
           }
@@ -2006,7 +2006,7 @@ window.KIMUN_CATALOG = {
             "name": "LUZ ESTRODOSCOPICA 2 KILO",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Otros"
           }
@@ -2065,7 +2065,7 @@ window.KIMUN_CATALOG = {
             "name": "TRES MEDIDAS",
             "brand": "",
             "detail": "",
-            "availability": "2",
+            "availability": "2.0",
             "mode": "Rental",
             "category": "Accesorios"
           },
@@ -2074,7 +2074,7 @@ window.KIMUN_CATALOG = {
             "name": "PESAS DE ARENA",
             "brand": "",
             "detail": "",
-            "availability": "30",
+            "availability": "30.0",
             "mode": "Rental",
             "category": "Accesorios"
           },
@@ -2137,7 +2137,7 @@ window.KIMUN_CATALOG = {
             "name": "PRACTICABLE CON RUEDAS",
             "brand": "",
             "detail": "",
-            "availability": "2",
+            "availability": "2.0",
             "mode": "Rental",
             "category": "Accesorios"
           },
@@ -2146,7 +2146,7 @@ window.KIMUN_CATALOG = {
             "name": "TURBINA CARACOL",
             "brand": "ANTARI",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Accesorios"
           },
@@ -2155,7 +2155,7 @@ window.KIMUN_CATALOG = {
             "name": "SOPLADOR",
             "brand": "",
             "detail": "",
-            "availability": "4",
+            "availability": "4.0",
             "mode": "Rental",
             "category": "Accesorios"
           },
@@ -2164,7 +2164,7 @@ window.KIMUN_CATALOG = {
             "name": "MAQUINA DE HUMO",
             "brand": "ANTARI",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Accesorios"
           },
@@ -2182,7 +2182,7 @@ window.KIMUN_CATALOG = {
             "name": "DIMER 6 SALIDAS DE 2K",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Accesorios"
           },
@@ -2191,7 +2191,7 @@ window.KIMUN_CATALOG = {
             "name": "DIMER 8 SALIDAS 1K",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Accesorios"
           },
@@ -2209,7 +2209,7 @@ window.KIMUN_CATALOG = {
             "name": "TELA TAMIZADOR 9X9",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Accesorios"
           },
@@ -2218,7 +2218,7 @@ window.KIMUN_CATALOG = {
             "name": "TELA CROMA AZUL 12X12",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Accesorios"
           },
@@ -2227,7 +2227,7 @@ window.KIMUN_CATALOG = {
             "name": "TELA CROMA AZUL 20X20",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Accesorios"
           },
@@ -2236,7 +2236,7 @@ window.KIMUN_CATALOG = {
             "name": "MARCO TAMIZADOR 12X12",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Accesorios"
           },
@@ -2245,7 +2245,7 @@ window.KIMUN_CATALOG = {
             "name": "MARCO TAMIZADOR 8X8",
             "brand": "",
             "detail": "",
-            "availability": "1",
+            "availability": "1.0",
             "mode": "Rental",
             "category": "Accesorios"
           }
